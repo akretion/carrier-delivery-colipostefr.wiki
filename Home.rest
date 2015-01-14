@@ -2,6 +2,8 @@
  TODO
 =======
 
+Merci d'affecter des personnes à ces tâches et/ou d'indiquer des priorités
+
 Laposte_api
 =============
 https://github.com/akretion/laposte_api
