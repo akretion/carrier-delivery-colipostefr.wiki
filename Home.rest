@@ -9,11 +9,13 @@ https://github.com/akretion/laposte_api
 * revoir les tests unitaires qui sont pourris et les étendre à So Colissimo
 * le fichier laposte_api/colissimo_and_so.py pourrait être découpé en 3 ou 4 selon les classes
 * au niveau du webservice international, il serait intéressant de capturer la requete (en cas d'échec) sous la forme xml, et la remonter dans Odoo (en pièces jointes?) car sans xml ColiPoste ne sait pas débugguer. Je n'ai pas réussi avec suds: tester avec suds-jurko
+* améliorer le readme (notamment so_colissimo)
+* 
 
 ColiPoste
 ===========
 
-* faire évoluer file_exchange vers la nouvelle solution pour échanger des fichiers qui prend en compte tous les besoins: mix connector_file + solution markus + file_exchange
+* faire évoluer file_exchange vers la nouvelle solution pour échanger des fichiers qui prend en compte tous les besoins: mix connector_file + solution markus + file_exchange : c2c et Akretion doivent s'y coller.
 * 
 
 
