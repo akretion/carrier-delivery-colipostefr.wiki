@@ -29,6 +29,7 @@ Colissimo
 * Alexis a beaucoup travaillé sur l'ergonomie en v8 pour les transporteurs (jeter un coup d'oeil à ses modules genre https://github.com/OCA/stock-logistics-tracking/pull/3) et lui demander son avis
 * Pousser ce point dans base_delivery_carrier_label https://github.com/akretion/carrier-delivery-colipostefr/blob/8.0/delivery_carrier_colipostefr/stock.py#L368
 * Alexis a commencé de mettre du code en v8 pour afficher le lien vers l'url de tracking: il faudra rendre cela générique
+* traduction du rapport du module 'delivery_carrier_deposit', j'ai pas tout saisi des subtilités de traduction qweb et je n'ai plus beaucoup le temps.
 
 So Colissimo
 =============
