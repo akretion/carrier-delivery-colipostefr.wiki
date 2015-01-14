@@ -14,13 +14,17 @@ https://github.com/akretion/laposte_api
 * au niveau du webservice international, il serait intéressant de capturer la requete (en cas d'échec) sous la forme xml, et la remonter dans Odoo (en pièces jointes?) car sans xml ColiPoste ne sait pas débugguer. Je n'ai pas réussi avec suds: tester avec suds-jurko. Le web service est friand de java pointer null exeception comme réponse de fail: très utile
 * améliorer le readme (notamment so_colissimo)
 * très optionnel: faire évoluer et cleaner cette library pour qu'elle puisse être facilement être appeler depuis un autre langage: php, ruby, java par exemple; j'envoi du json depuis mon langage et j'ai ma réponse en json. Pourquoi faire cela: ColiPoste va faire évoluer ses services notamment pour l'outre-mer, donc autant ne pas diluer les efforts de tous pour être à jour
+* avoir un maximum de logs des appels webservice vers laposte dans odoo, pour diagnostiquer les pbs
+* pour les pays qui n'ont pas de code postaux (cameroun), demander à laposte comment on est censé faire, alors que le champ "zip" est obligatoire dans l'appel au webservice (ça marche si on met "." dans le champ zip pour contourner le pb)
+* sur les étiquettes internationales, le nom du partenaire est écrit 2 fois
+* sur les étiquettes internationales, street est en dessous de street2
 
 ColiPoste
 ===========
 
 * faire évoluer file_exchange (utilisé pour l'EDI fin de journée) vers la nouvelle solution pour échanger des fichiers qui prend en compte tous les besoins: mix connector_file + solution markus + file_exchange (v8 only) : c2c et Akretion doivent s'y coller.
 * en cas d'échec du webservice internationale: envoyer en un clic le fichier xml d'appel à solutions.colissimo@laposte.fr: comme ça en cas d'erreur le client est autonome et se débrouille avec Coliposte
-
+* EDI fin de journée: j'ai appris le 13/1/2015 lors d'un échange téléphonique avec la hotline EDI de la Poste que la méthode "control.file" était obsolète, et que tout le monde devrait passer d'ici qq mois à la méthode "rename/.ok". J'ai déjà du code qui marche en ".ok", mais il faudrait une implémentation générique dans file-exchange.
 
 
 Colissimo
