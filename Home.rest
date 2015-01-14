@@ -24,8 +24,10 @@ Colissimo
 ===========
 * Alexis a refactoré new-report-instrastat, donc la dépendance (l10n_fr_intrastat_product) est impacté. Sans doute utile de passer au nouveau découpage de module: interroger Alexis
 * Alexis a fait un CN23 en aeroo mais si qlqu'un a un peu de temps il pourrait le faire en qweb.
-
+* Alexis a beaucoup travaillé sur l'ergonomie en v8 pour les transporteurs (jeter un coup d'oeil à ses modules genre https://github.com/OCA/stock-logistics-tracking/pull/3) et lui demander son avis
+* 
 
 So Colissimo
 =============
 * So Colissimo utilise file exchange non seulement pour l'EDI fin de journée mais aussi pour récupérer le fichier 'point relais' de 14 000 adresses. On mets à jour les données d'Odoo avec ce fichier tous les jours grâce à file exchange. Le code fonctionne mais est assez grade. Nécessité de rester avec des requetes sql sinon les performances sont catastrophiques.
+* Porter So Colissimo en v8 (avant cela revoir le module v7)
