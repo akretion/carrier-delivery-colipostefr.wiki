@@ -6,16 +6,16 @@ Laposte_api
 =============
 https://github.com/akretion/laposte_api
 
-* revoir les tests unitaires qui sont pourris et les étendre à So Colissimo
+* revoir les tests unitaires qui sont pourris et les étendre à So Colissimo: https://github.com/akretion/laposte_api/blob/master/laposte_api/test_coliposte.py
 * le fichier laposte_api/colissimo_and_so.py pourrait être découpé en 3 ou 4 selon les classes
 * au niveau du webservice international, il serait intéressant de capturer la requete (en cas d'échec) sous la forme xml, et la remonter dans Odoo (en pièces jointes?) car sans xml ColiPoste ne sait pas débugguer. Je n'ai pas réussi avec suds: tester avec suds-jurko
 * améliorer le readme (notamment so_colissimo)
-* 
+* très optionnel: faire évoluer et cleaner cette library pour qu'elle puisse être facilement être appeler depuis un autre langage: php, ruby, java par exemple; j'envoi du json depuis mon langage et j'ai ma réponse en json. Pourquoi faire cela: ColiPoste va faire évoluer ses services notamment pour l'outre-mer, donc autant ne pas diluer les efforts de tous pour être à jour
 
 ColiPoste
 ===========
 
-* faire évoluer file_exchange vers la nouvelle solution pour échanger des fichiers qui prend en compte tous les besoins: mix connector_file + solution markus + file_exchange : c2c et Akretion doivent s'y coller.
+* faire évoluer file_exchange (utilisé pour l'EDI fin de journée) vers la nouvelle solution pour échanger des fichiers qui prend en compte tous les besoins: mix connector_file + solution markus + file_exchange (v8 only) : c2c et Akretion doivent s'y coller.
 * en cas d'échec du webservice internationale: envoyer en un clic le fichier xml d'appel à solutions.colissimo@laposte.fr: comme ça en cas d'erreur le client est autonome et se débrouille avec Coliposte
 
 
@@ -27,4 +27,4 @@ Colissimo
 
 So Colissimo
 =============
-
+* So Colissimo utilise file exchange non seulement pour l'EDI fin de journée mais aussi pour récupérer le fichier 'point relais' de 14 000 adresses. On mets à jour les données d'Odoo avec ce fichier tous les jours. Le code fonctionne mais est assez grade
