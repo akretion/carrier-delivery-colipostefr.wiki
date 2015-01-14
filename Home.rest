@@ -2,6 +2,13 @@
  TODO
 =======
 
+ColiPoste
+===========
+
+* faire évoluer file_exchange vers la nouvelle solution pour échanger des fichiers qui prend en compte tous les besoins: mix connector_file + solution markus + file_exchange
+
+
+
 Colissimo
 ===========
 
