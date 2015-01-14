@@ -16,7 +16,7 @@ ColiPoste
 ===========
 
 * faire évoluer file_exchange vers la nouvelle solution pour échanger des fichiers qui prend en compte tous les besoins: mix connector_file + solution markus + file_exchange : c2c et Akretion doivent s'y coller.
-* 
+* en cas d'échec du webservice internationale: envoyer en un clic le fichier xml d'appel à solutions.colissimo@laposte.fr: comme ça en cas d'erreur le client est autonome et se débrouille avec Coliposte
 
 
 
