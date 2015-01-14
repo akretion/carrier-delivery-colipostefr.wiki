@@ -27,4 +27,4 @@ Colissimo
 
 So Colissimo
 =============
-* So Colissimo utilise file exchange non seulement pour l'EDI fin de journée mais aussi pour récupérer le fichier 'point relais' de 14 000 adresses. On mets à jour les données d'Odoo avec ce fichier tous les jours. Le code fonctionne mais est assez grade
+* So Colissimo utilise file exchange non seulement pour l'EDI fin de journée mais aussi pour récupérer le fichier 'point relais' de 14 000 adresses. On mets à jour les données d'Odoo avec ce fichier tous les jours grâce à file exchange. Le code fonctionne mais est assez grade. Nécessité de rester avec des requetes sql sinon les performances sont catastrophiques.
