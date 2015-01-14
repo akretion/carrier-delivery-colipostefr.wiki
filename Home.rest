@@ -27,7 +27,8 @@ Colissimo
 * Alexis a refactoré new-report-instrastat, donc la dépendance (l10n_fr_intrastat_product) est impacté. Sans doute utile de passer au nouveau découpage de module: interroger Alexis
 * Alexis a fait un CN23 en aeroo mais si qlqu'un a un peu de temps il pourrait le faire en qweb.
 * Alexis a beaucoup travaillé sur l'ergonomie en v8 pour les transporteurs (jeter un coup d'oeil à ses modules genre https://github.com/OCA/stock-logistics-tracking/pull/3) et lui demander son avis
-* 
+* Pousser ce point dans base_delivery_carrier_label https://github.com/akretion/carrier-delivery-colipostefr/blob/8.0/delivery_carrier_colipostefr/stock.py#L368
+* Alexis a commencé de mettre du code en v8 pour afficher le lien vers l'url de tracking: il faudra rendre cela générique
 
 So Colissimo
 =============
