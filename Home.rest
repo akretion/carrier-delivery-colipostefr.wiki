@@ -8,6 +8,7 @@ Laposte_api
 =============
 https://github.com/akretion/laposte_api
 
+* duplicate code: on a ce code https://github.com/akretion/laposte_api/blob/master/laposte_api/label_helper.py dans 3 de nos libs/module transporteurs. C'est juste un script pour valider les datas en entrée. Il faudrait que cela soit plus générique et réutilisable sans duplicate: des suggestions ? 
 * revoir les tests unitaires qui sont pourris (du coup ça utilise des tests unitaires, mais ça n'en est pas): https://github.com/akretion/laposte_api/blob/master/laposte_api/test_coliposte.py. Avoir des tests unitaires pour ce genre de focntion: https://github.com/akretion/laposte_api/blob/master/laposte_api/colissimo_and_so.py#L364. Avoir des tests unitaires pour So Colissimo. 
 * le fichier laposte_api/colissimo_and_so.py pourrait être découpé en 3 ou 4 fichiers selon les classes
 * au niveau du webservice international, il serait intéressant de capturer la requete (en cas d'échec) sous la forme xml, et la remonter dans Odoo (en pièces jointes?) car sans xml ColiPoste ne sait pas débugguer. Je n'ai pas réussi avec suds: tester avec suds-jurko. Le web service est friand de java pointer null exeception comme réponse de fail: très utile
