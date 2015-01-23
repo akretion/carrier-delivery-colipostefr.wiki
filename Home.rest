@@ -25,6 +25,7 @@ ColiPoste
 * faire évoluer file_exchange (utilisé pour l'EDI fin de journée) vers la nouvelle solution pour échanger des fichiers qui prend en compte tous les besoins: mix connector_file + solution markus + file_exchange (v8 only) : c2c et Akretion doivent s'y coller.
 * en cas d'échec du webservice internationale: envoyer en un clic le fichier xml d'appel à solutions.colissimo@laposte.fr: comme ça en cas d'erreur le client est autonome et se débrouille avec Coliposte
 * EDI fin de journée: j'ai appris le 13/1/2015 lors d'un échange téléphonique avec la hotline EDI de la Poste que la méthode "control.file" était obsolète, et que tout le monde devrait passer d'ici qq mois à la méthode "rename/.ok". J'ai déjà du code qui marche en ".ok", mais il faudrait une implémentation générique dans file-exchange.
+* sortir du module coliposte le code qui écrit le poids sur stock.quant.package et mettre ça dans un module générique OCA existant
 
 
 Colissimo
